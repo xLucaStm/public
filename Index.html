@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculadora de Programação Linear</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Calculadora de Programação Linear</h1>
+
+      <p>
+        <b>Função Objetivo:</b> Max Z =
+        <input id="c1" type="number" value="0" placeholder="C1" />x₁ +
+        <input id="c2" type="number" value="0" placeholder="C2" />x₂
+      </p>
+
+      <h3>Restrições:</h3>
+      <p>
+        <input id="a1" type="number" value="0" placeholder="a1" />x₁ +
+        <input id="b1" type="number" value="0" placeholder="b1" />x₂ ≤
+        <input id="r1" type="number" value="0" placeholder="r1" />
+      </p>
+      <p>
+        <input id="a2" type="number" value="0" placeholder="a2" />x₁ +
+        <input id="b2" type="number" value="0" placeholder="b2" />x₂ ≤
+        <input id="r2" type="number" value="0" placeholder="r2" />
+      </p>
+      <p>
+        <input id="a3" type="number" value="0" placeholder="a3" />x₁ ≤
+        <input id="r3" type="number" value="0" placeholder="r3" />
+      </p>
+      <p>
+        <input id="b3" type="number" value="0" placeholder="b3" />x₂ ≤
+        <input id="r4" type="number" value="0" placeholder="r4" />
+      </p>
+
+      <button id="btnCalcular">Calcular</button>
+
+      <div id="resultado"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
